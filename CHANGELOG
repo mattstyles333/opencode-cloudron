@@ -1,3 +1,9 @@
+[1.2.0]
+* Update OpenCode to 2.5.1 ([release notes](https://github.com/anomalyco/opencode/releases))
+* Update GitHub CLI to 2.107.0
+* Update uv to 0.13.14
+* Update base image to cloudron/node-base:24-20261202
+
 [1.1.0]
 * Health check now confirms the API and database answer, and reveals only up or down
 * OpenCode server logs appear in the Cloudron app log
